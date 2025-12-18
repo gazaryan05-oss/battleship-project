@@ -8,3 +8,5 @@ This version:
 - Ships do not touch (even diagonally).
 - Game prints boards and records moves to `data/game_state.csv`.
 - Press Ctrl+C to quit early.
+## Заметки по разработке
+README обновлён в feature-ветке.
